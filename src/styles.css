@@ -1,0 +1,18 @@
+body {
+  font-family: sans-serif;
+  margin: 20px;
+}
+.spacer {
+  height: 800px;
+  background-color: #eee;
+  margin: 20px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+}
+.lazy-wrapper {
+  border: 1px dashed #ccc;
+  margin: 20px 0;
+  padding: 10px;
+}
